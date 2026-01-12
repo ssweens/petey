@@ -53,7 +53,7 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 
 2. Set up the development environment:
    ```bash
-   pip install -e ".[dev]"
+   uv sync --dev
    ```
 
 3. Run the tests to make sure everything works:
@@ -65,15 +65,14 @@ We use GitHub issues to track public bugs. Report a bug by [opening a new issue]
 
 We use the following tools to maintain code quality:
 
-- **Black**: For code formatting
-- **Ruff**: For linting and code analysis
+- **Ruff**: For code formatting and linting
 - **MyPy**: For type checking
 
 Before submitting a pull request, please run:
 
 ```bash
 # Format code
-black petey/ tests/
+ruff format petey/ tests/
 
 # Lint code
 ruff check petey/ tests/

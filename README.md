@@ -41,7 +41,7 @@ pip install -e .
 ```bash
 git clone https://github.com/ssweens/petey.git
 cd petey
-pip install -e ".[dev]"
+uv sync --dev
 ```
 
 ## Quick Start
@@ -135,7 +135,7 @@ pytest
 ### Code Formatting
 
 ```bash
-black petey/
+ruff format petey/
 ```
 
 ### Type Checking

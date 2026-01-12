@@ -40,7 +40,7 @@ jobs:
     
     - name: Check code formatting
       run: |
-        uv run python -m black --check petey/ || true  # Allow failure for now
+        uv run ruff format --check petey/ || true  # Allow failure for now
 
   build:
     runs-on: ubuntu-latest
